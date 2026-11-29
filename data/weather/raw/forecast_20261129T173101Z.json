@@ -1,0 +1,39 @@
+{
+ "schema_version": "weather_raw_v1",
+ "snapshot_id": "20261129T173100Z_pregame_window",
+ "provider": "open-meteo",
+ "endpoint": "https://api.open-meteo.com/v1/forecast",
+ "params": {
+  "latitude": "29.6847,27.9759,41.5061,39.0955,39.7601,25.9580,37.4030,30.3239,33.5276,42.0909,47.5952,33.7554,41.8623,36.1665",
+  "longitude": "-95.4107,-82.5033,-81.6995,-84.5161,-86.1639,-80.2389,-121.9700,-81.6373,-112.2626,-71.2643,-122.3316,-84.4008,-87.6167,-86.7713",
+  "hourly": "temperature_2m,relative_humidity_2m,precipitation_probability,precipitation,snowfall,weather_code,wind_speed_10m,wind_gusts_10m",
+  "temperature_unit": "fahrenheit",
+  "wind_speed_unit": "mph",
+  "precipitation_unit": "inch",
+  "timezone": "GMT",
+  "timeformat": "unixtime",
+  "forecast_days": 16
+ },
+ "venues_requested": [
+  "HOU00",
+  "TAM00",
+  "CLE00",
+  "CIN00",
+  "IND00",
+  "MIA00",
+  "SFO01",
+  "JAX00",
+  "PHO00",
+  "BOS00",
+  "SEA00",
+  "ATL97",
+  "CHI98",
+  "NAS00"
+ ],
+ "retrieval_started_at": "2026-11-29T17:31:01.134365+00:00",
+ "fetched_at": "2026-11-29T17:31:01.197446+00:00",
+ "http_status": 429,
+ "response_sha256": "6e865e9281880042a66bbc55f7c73e96ca59da4abc5880880010fdf293c95554",
+ "license": "CC-BY 4.0 (Open-Meteo)",
+ "response_body": "{\"reason\":\"Daily API request limit exceeded. Please try again tomorrow.\",\"error\":true}"
+}
