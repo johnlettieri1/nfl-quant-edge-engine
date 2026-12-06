@@ -1,0 +1,15 @@
+{
+ "schema_version": "paid_pull_claim_v1",
+ "claim_id": "claim_20261206T205551Z_pregame_window_r47700590224-1-1",
+ "claim_ts": "2026-12-06T20:55:51.841037+00:00",
+ "kind": "pregame_window",
+ "run_id": "47700590224-1-1",
+ "ttl_minutes": 20,
+ "scheduled_target": null,
+ "event_ids": [
+  "4116dbff75ab7957b69c2152f204b74d",
+  "c186c605febd6370b292469c9151cfb3"
+ ],
+ "trigger": "external_dispatch",
+ "note": "intent to make ONE paid odds pull; not a quote and not a capture"
+}
