@@ -1,0 +1,12 @@
+{
+ "schema_version": "paid_pull_claim_v1",
+ "claim_id": "claim_20261224T141140Z_thu_scheduled_r51601819228-1-1",
+ "claim_ts": "2026-12-24T14:11:40.776732+00:00",
+ "kind": "thu_scheduled",
+ "run_id": "51601819228-1-1",
+ "ttl_minutes": 20,
+ "scheduled_target": "2026-12-24T14:10:00+00:00",
+ "event_ids": [],
+ "trigger": "external_dispatch",
+ "note": "intent to make ONE paid odds pull; not a quote and not a capture"
+}
